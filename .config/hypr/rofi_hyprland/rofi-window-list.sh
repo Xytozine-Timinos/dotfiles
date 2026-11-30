@@ -35,7 +35,7 @@ active_addr=$(hyprctl activewindow -j | jq -r '.address')
 # Fetch window, labeling ID -98 as "Hidden"
 window_data=$(hyprctl -j clients | jq -r '
     sort_by(.workspace.id, .title)[] 
-    | (if .workspace.id == -98 then "Hidden" else "Workspace \(.workspace.id)" end) as $ws_label
+    | (if .workspace.id == null then "Hidden" else "Workspace \(.workspace.id)" end) as $ws_label
     | "\($ws_label): \(.class): \(.title)\t\(.address)\t\(.workspace.id)"
 ')
 
@@ -84,7 +84,7 @@ wsid=$(echo "$matched_line" | cut -f3)
 
 if [[ -n "$addr" ]]; then
 	target_pid=$(hyprctl clients -j | jq -r ".[] | select(.address == \"$addr\") | .pid")
-	if [[ "$wsid" == "-98" ]]; then
+	if [[ "$wsid" == "null" ]]; then
 		# Handle hidden window: cleanup stack and move to current workspace
 		notify-send "Window showed!" "Process ID: $target_pid" -h string:x-dunst-stack-tag:window_show_hide
 		[[ -n "$target_pid" ]] && sed -i "/^$target_pid$/d" "$stack_file"
