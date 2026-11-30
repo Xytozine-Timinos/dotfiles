@@ -19,10 +19,10 @@ done
 case "$1" in
 next)
 	next_idx=$(((idx + 1) % count))
-	hyprctl dispatch workspace "${ws_array[$next_idx]}"
+	hyprctl dispatch "hl.dsp.focus({ workspace = '${ws_array[$next_idx]}' })"
 	;;
 prev)
 	prev_idx=$(((idx - 1 + count) % count))
-	hyprctl dispatch workspace "${ws_array[$prev_idx]}"
+	hyprctl dispatch "hl.dsp.focus({ workspace = '${ws_array[$prev_idx]}' })"
 	;;
 esac
