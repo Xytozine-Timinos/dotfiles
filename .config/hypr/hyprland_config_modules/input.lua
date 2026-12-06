@@ -6,6 +6,7 @@ hl.config({
 	input = {
 		follow_mouse = 1,
 		sensitivity = 0.22,
+		accel_profile = "flat",
 		touchpad = {
 			natural_scroll = true,
 			disable_while_typing = false,
