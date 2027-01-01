@@ -56,4 +56,13 @@ if hl.plugin.hyprbars ~= nil then
 		icon = "󰖲",
 		action = "~/.config/hypr/rofi_hyprland/rofi-window-ws-switch/workspace_input_number_window_switch.sh",
 	})
+	if hl.plugin.overview ~= nil then
+		hl.plugin.hyprbars.add_button({
+			bg_color = "rgb(f5e0dc)",
+			fg_color = _G.Bar_color,
+			size = 22,
+			icon = "󰕬",
+			action = "hyprctl dispatch 'hl.plugin.overview.toggle()'"
+		})
+	end
 end
