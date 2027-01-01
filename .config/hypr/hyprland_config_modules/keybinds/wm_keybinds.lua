@@ -69,7 +69,11 @@ hl.bind(mod .. " + i ", hl.dsp.exec_cmd(home .. "/.config/rofi/modules/rofi-user
 -- Toggle waybar visibility
 hl.bind(
 	mod .. "+ minus",
-	hl.dsp.exec_cmd('pkill -USR1 waybar && notify-send -t 2300 "Waybar Visibility Toggled!" "Press Mod+- to toggle"')
+	-- hl.dsp.exec_cmd('pkill -USR1 waybar && notify-send -t 2300 "Waybar Visibility Toggled!" "Press Mod+- to toggle"')
+	hl.dsp.exec_cmd(
+		home
+			.. '/.config/waybar/scripts/waybar_toggle_visibility.sh && notify-send -t 2300 "Waybar Visibility Toggled!" "Press Mod+- to toggle"'
+	)
 )
 
 -- Cycle between workspace previously

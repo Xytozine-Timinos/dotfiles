@@ -62,7 +62,20 @@ if hl.plugin.hyprbars ~= nil then
 			fg_color = _G.Bar_color,
 			size = 22,
 			icon = "󰕬",
-			action = "hyprctl dispatch 'hl.plugin.overview.toggle()'"
+			action = [[bash -c '
+				hyprctl eval "
+					local f = io.open(\"/tmp/waybar.hidden\", \"r\")
+					local waybar_hidden = false
+					if f then
+						f:close()
+						waybar_hidden = true
+					end
+					if not waybar_hidden then
+						hl.exec_cmd(\"pkill -USR1 waybar\")
+					end
+					hl.plugin.overview.toggle()
+				"
+			']],
 		})
 	end
 end
