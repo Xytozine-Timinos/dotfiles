@@ -49,7 +49,7 @@ Posted on r/unixporn on 14 May 2026: <BR>
 https://www.reddit.com/r/unixporn/s/v6qrrSL9JR <BR>
 
 ## Preview
-Wallpaper: aris (armed) & kei from blue archive by feilingdong <BR>
+Wallpaper (Upscaled and cropped from original): HK416/Klukai from GFL by Ryunosuke Nikaido <BR>
 Hyprland with dotfiles options (see below at the configuration section):
 ```
 bar_color=black
@@ -58,11 +58,9 @@ bar_dynamic_style=true
 bar_dynamic_round_style=true
 bar_top=false
 ```
-This one I edited on GIMP to make the background match the bar, making it disappear <BR>
-This is on a ultra-wide monitor (2560x1080) <BR>
-![alt text](https://codeberg.org/Xytozine/dotfiles-image/raw/branch/main/2026-07-14_09-36-21_desktop.png)
-This is on my laptop monitor full hd (1920x1080)<BR>
-![alt text](https://codeberg.org/Xytozine/dotfiles-image/raw/branch/main/2026-07-14_09-42-50_desktop.png)
+This one I edited on GIMP to make the background match the color of the bar<BR>
+This is on an ultra-wide monitor (2560x1080) <BR>
+![alt text](https://codeberg.org/Xytozine/dotfiles-image/raw/branch/main/2027-01-02_14-08-51_desktop.png)
 
 >[!NOTE]
 >Waybar on smaller monitors/resolution will become big and clutter, I do not recommend using this dotfiles on any monitor smaller than 1920x1080 or fullhd
