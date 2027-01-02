@@ -178,7 +178,7 @@ sudo apt install hyprpm
 
 Then re-log in the Hyprland environment<BR>
 
-Opent the terminal and install these for the best Hyprland experience.
+Open the terminal and install these for the best Hyprland experience.
 
 ```
 hyprpm update
