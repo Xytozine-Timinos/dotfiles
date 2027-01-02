@@ -224,7 +224,7 @@ Supported Distros (and package managers):
 - Fedora (dnf)
 - Debian/Ubuntu (apt)
 
-__USAGE__
+__USAGE__<BR>
 Very straight forward:
 - `update`: update the package manager's repositories
 - `upgrade`: upgrade the packages
