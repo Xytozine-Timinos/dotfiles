@@ -3,7 +3,7 @@ Official links for this dotfiles:
 - https://github.com/Xytozine-Timinos/dotfiles
 
 > [!NOTE]
-> __Generative AI Usage Disclosure__ (I have no clue how to write this but here we are) <BR>
+> <u>**Generative AI Usage Disclosure**</u> (I have no clue how to write this but here we are) <BR>
 > I used some AI models to help me with the code in this project.<BR>
 > The infrastructure is maintained by myself.<BR>
 > Some components in this project is done and optimised by AI.<BR>
