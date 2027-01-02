@@ -2,6 +2,14 @@ Official links for this dotfiles:
 - https://codeberg.org/Xytozine/dotfiles
 - https://github.com/Xytozine-Timinos/dotfiles
 
+> [!NOTE]
+> __Generative AI Usage Disclosure__ (I have no clue how to write this but here we are)
+> I used some AI models to help me with the code in this project.
+> The infrastructure is maintained by myself.
+> Some components in this project is done and optimised by AI.
+> I take full responsibility of this project by myself.
+> All code is ensured to run and functional without any errors by myself.
+
 ## List of things will be covered in this ReadMe:
 - [About](#about)
 - [Preview](#preview)
