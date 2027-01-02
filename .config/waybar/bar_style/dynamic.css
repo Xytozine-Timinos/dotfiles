@@ -286,6 +286,9 @@ box:hover > #custom-network.ethernet {
 	transition: all 0.2s ease;
 }
 
+box:hover > #custom-hyprland-settings,
+box:hover > #custom-search,
+box:hover > #custom-apps,
 box:hover > #custom-notification-center,
 box:hover > #custom-power,
 box:hover > #custom-bluetooth.powered-off,
@@ -294,7 +297,7 @@ box:hover > #custom-bluetooth.one-device {
 	min-width: 27px;
 }
 
-/* #custom-hyprsunset:hover, */
+#custom-hyprsunset:hover,
 box:hover > #custom-network {
 	min-width: 37px;
 }
