@@ -8,7 +8,7 @@ Official links for this dotfiles:
 > The infrastructure is maintained by myself.<BR>
 > Some components in this project is done and optimised by AI.<BR>
 > I take full responsibility of this project by myself.<BR>
-> All code is ensured to run and functional without any errors by myself.<BR>
+> All code are tested and ensured to run and functional without any errors by myself.<BR>
 
 ## List of things will be covered in this ReadMe:
 - [About](#about)
