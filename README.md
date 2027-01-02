@@ -237,7 +237,7 @@ Very straight forward:
 
 ## CONFIGURATION
 
-Run this command to generate the config dir and the file itself:
+Run these commands to generate the config dir and the file itself:
 
 ```
 mkdir ~/.config/dtf-config/
