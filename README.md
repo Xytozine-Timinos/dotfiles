@@ -20,7 +20,7 @@ Official links for this dotfiles:
 
 ## About
 
-___DEVELOPED ON UBUNTU 26.04 AND LINUX MINT - zena (Ubuntu 24.04 LTS). DEPLOYED & TESTED ON FEDORA___<BR>
+___DEVELOPED ON UBUNTU 26.04.X AND LINUX MINT - Adrien (Ubuntu 26.04.X LTS).___<BR>
 
 __Project Size__<BR>
 
