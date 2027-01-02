@@ -239,9 +239,55 @@ else
 	echo -e " \033[1;32m\033[0m \e[1;33mKernel Version:\033[0m $(uname -r)"
 fi
 
-#LINUX USE DATE
-echo -e " \033[1;32m\033[0m \e[1;33mUsed Linux since \033[1;36m$(date -d "$(stat / | grep Birth | awk '{print $2}')" +%d/%b/%Y)\e[1;33m for \033[1;31m$((($(date +%s) - $(date -d "$(stat / | grep Birth | awk '{print $2}')" +%s)) / 86400))\e[1;33m days\033[0m"
+#LINUX USE DATE (claude helped me with this one)
+linux_age() (
+	birth=$(stat -c %w / | cut -d' ' -f1)
+	[[ $birth == [0-9]* ]] || {
+		exit 1
+	}
+	today=$(date +%F)
 
+	IFS=- read -r by bm bd <<<"$birth"
+	IFS=- read -r ty tm td <<<"$today"
+
+	# date on which N full months have passed (31 Jan + 1 month = end of Feb)
+	anchor() {
+		local first last
+		first=$(date -ud "$by-$bm-01 +$1 months" +%F)
+		last=$(date -ud "$first +1 month -1 day" +%d)
+		printf '%s-%02d' "${first%-*}" $((10#$bd < 10#$last ? 10#$bd : 10#$last))
+	}
+
+	total=$(((ty - by) * 12 + 10#$tm - 10#$bm))
+	a=$(anchor $total)
+	if [[ $a > $today ]]; then
+		((total--))
+		a=$(anchor $total)
+	fi
+
+	y=$((total / 12))
+	m=$((total % 12))
+	d=$((($(date -ud "$today" +%s) - $(date -ud "$a" +%s)) / 86400))
+
+	# "1 year", "2 years"
+	plural() {
+		printf '%d %s' "$1" "$2"
+		(($1 == 1)) || printf s
+	}
+
+	age=""
+	((y > 0)) && age+="$(plural $y year) "
+	((m > 0)) && age+="$(plural $m month) "
+	# show days if non-zero, or if there is nothing else to show
+	if ((d > 0)) || [[ -z $age ]]; then
+		age+="$(plural $d day)"
+	fi
+	age=${age% } # trim trailing space
+
+	echo -e " \033[1;32m\033[0m \e[1;33mUsed Linux since \033[1;36m$(date -d "$birth" +%d/%b/%Y)\e[1;33m for \033[1;31m$age\033[0m"
+)
+
+linux_age
 #PACKAGE MANAGERS ALIASES
 if [[ -f "$HOME/.easy_package_managers.sh" ]]; then
 	source "$HOME/.easy_package_managers.sh"
