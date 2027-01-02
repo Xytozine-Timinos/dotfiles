@@ -69,11 +69,10 @@ This is on my laptop monitor full hd (1920x1080)<BR>
 
 ## Installation
 
-Install the font:
-
 > [!WARNING]
 > Make sure make backups of your dotfiles before install this
 
+Install the font:<BR>
 - FONT: Jetbrainsmono Nerd Font Regular and Jetbrainsmono Nerd Font Bold ([link to download fonts](https://www.nerdfonts.com/font-downloads))
 
 > [!NOTE]
